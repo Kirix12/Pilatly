@@ -1,0 +1,19 @@
+# Archivos de caché y herramientas de Flutter
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Carpeta de compilación (esto es lo que más pesa)
+build/
+
+# Configuración del editor
+.vscode/
+.idea/
+
+# Binarios de aplicaciones (esto no debe ir al código)
+*.apk
+*.aab
+
+# Archivos locales de entorno (donde pones tus llaves secretas)
+.env
